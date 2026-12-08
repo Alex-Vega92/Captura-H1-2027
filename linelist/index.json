@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-10-23",
+ "actualizado": "2026-12-07",
  "archivos": [
   {
    "id": "LL_S12026_FTW",
@@ -24,6 +24,18 @@
    "cols": 32,
    "fotos": 540,
    "kb": 1995
+  },
+  {
+   "id": "LL_S12026_BAG",
+   "season": "S1-2026",
+   "type": "BAG",
+   "fecha": "7-dic-2026",
+   "file": "Line Sheets de Bags (Merchandising México)",
+   "src": "linelist/LL_S12026_BAG.json",
+   "rows": 9,
+   "cols": 18,
+   "fotos": 7,
+   "kb": 27
   },
   {
    "id": "LL_S22026_FTW",
@@ -74,6 +86,18 @@
    "kb": 2269
   },
   {
+   "id": "LL_S32026_BAG",
+   "season": "S3-2026",
+   "type": "BAG",
+   "fecha": "7-dic-2026",
+   "file": "Line Sheets de Bags (Merchandising México)",
+   "src": "linelist/LL_S32026_BAG.json",
+   "rows": 25,
+   "cols": 18,
+   "fotos": 25,
+   "kb": 106
+  },
+  {
    "id": "LL_S42026_FTW",
    "season": "S4-2026",
    "type": "FTW",
@@ -98,6 +122,18 @@
    "kb": 2306
   },
   {
+   "id": "LL_S42026_BAG",
+   "season": "S4-2026",
+   "type": "BAG",
+   "fecha": "7-dic-2026",
+   "file": "Line Sheets de Bags (Merchandising México)",
+   "src": "linelist/LL_S42026_BAG.json",
+   "rows": 29,
+   "cols": 18,
+   "fotos": 29,
+   "kb": 124
+  },
+  {
    "id": "LL_H12027_FTW",
    "season": "H1-2027",
    "type": "FTW",
@@ -120,6 +156,18 @@
    "cols": 36,
    "fotos": 531,
    "kb": 3935
+  },
+  {
+   "id": "LL_H12027_BAG",
+   "season": "H1-2027",
+   "type": "BAG",
+   "fecha": "7-dic-2026",
+   "file": "Line Sheets de Bags (Merchandising México)",
+   "src": "linelist/LL_H12027_BAG.json",
+   "rows": 39,
+   "cols": 18,
+   "fotos": 38,
+   "kb": 176
   },
   {
    "id": "LL_H12027_4V_FTW",
