@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-15",
  "archivos": [
   {
    "id": "LL_S12026_FTW",
@@ -216,6 +216,30 @@
    "cols": 40,
    "fotos": 528,
    "kb": 5153
+  },
+  {
+   "id": "LL_H22027_1V_FTW",
+   "season": "H2-2027 1V",
+   "type": "FTW",
+   "fecha": "15-dic-2026 (1ra ventana)",
+   "file": "H2 2027 FTW LATAM Line List General 11.30.2026 (4).xlsx",
+   "src": "linelist/LL_H22027_1V_FTW.json",
+   "rows": 697,
+   "cols": 140,
+   "fotos": 607,
+   "kb": 3544
+  },
+  {
+   "id": "LL_H22027_1V_JBB",
+   "season": "H2-2027 1V",
+   "type": "JBB",
+   "fecha": "15-dic-2026 (1ra ventana)",
+   "file": "H2 2027 LATAM Personalization Line List_General 11.30.26 (2).xlsx",
+   "src": "linelist/LL_H22027_1V_JBB.json",
+   "rows": 529,
+   "cols": 41,
+   "fotos": 488,
+   "kb": 1145
   }
  ]
 }
