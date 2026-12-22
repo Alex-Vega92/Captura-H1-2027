@@ -1,29 +1,29 @@
 {
- "actualizado": "2026-09-25",
+ "actualizado": "2026-12-22",
  "archivos": [
+  {
+   "id": "PR_H22027_FTW",
+   "season": "H2-2027",
+   "type": "FTW",
+   "fecha": "01-dic-2026",
+   "file": "Lista de Precios FW H2-2027 - Approved - 01-12-2026.xlsx",
+   "src": "precios/PR_H22027_FTW.bin",
+   "salt": "fpu+7tkYSFfR5KkfPRrr6w==",
+   "iv": "WAbCLLPuMYz/XyQg",
+   "iter": 250000,
+   "kb": 62
+  },
   {
    "id": "PR_H12027_FTW",
    "season": "H1-2027",
    "type": "FTW",
-   "fecha": "05-jun-2026",
-   "file": "Lista_de_Precios_FW_H1-2027_05-06-2026-Approved.xlsx",
+   "fecha": "01-dic-2026",
+   "file": "Lista de Precios FW H1-2027 - Actualización Approved  - 01-12-2026.xlsx",
    "src": "precios/PR_H12027_FTW.bin",
-   "salt": "JZlWCK6UShsTknOsvrcBNA==",
-   "iv": "s+/OwuVr1h9W/Q7S",
+   "salt": "tXecYwVJGvWxTaOa/m0BhQ==",
+   "iv": "pIL71bW9xFbOlj16",
    "iter": 250000,
-   "kb": 53
-  },
-  {
-   "id": "PR_H12027_JBB",
-   "season": "H1-2027",
-   "type": "JBB",
-   "fecha": "27-may-2026",
-   "file": "Lista_de_Precios_JIBB_H1-2027_27-05-2026-Approved.xlsx",
-   "src": "precios/PR_H12027_JBB.bin",
-   "salt": "fZr5O4saLnhqysr9IHPZKg==",
-   "iv": "yjzbYJfYZMAmhPL9",
-   "iter": 250000,
-   "kb": 1804
+   "kb": 42
   }
  ]
 }
